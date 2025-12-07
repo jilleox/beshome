@@ -1,0 +1,113 @@
+/* --- Color Variables --- */
+:root {
+    --color-white: #ffffff;
+    --color-blue-dark: #004d99; /* Deep Blue for text and primary elements */
+    --color-blue-light: #4a90e2; /* Lighter Blue for buttons */
+    --color-yellow: #f8e71c; /* Bright Yellow for accents */
+    --color-yellow-dark: #d6c40e; /* Darker Yellow for hover */
+}
+
+/* --- Base Styles --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-blue-dark);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header & Logo --- */
+.header {
+    padding: 20px 0;
+}
+
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 120px; /* Adjust size as needed */
+    height: auto;
+    border-radius: 50%; /* Optional: If your logo is circular */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 1.8em;
+    color: var(--color-blue-dark);
+    margin-top: 10px;
+}
+
+/* --- Main Content --- */
+.main-content {
+    flex-grow: 1; /* Allows content area to fill vertical space */
+    padding: 40px 20px;
+}
+
+.main-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--color-blue-dark);
+}
+
+/* --- Link Buttons --- */
+.link-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between buttons */
+    flex-wrap: wrap; /* Allows wrapping on small screens */
+}
+
+.link-button {
+    display: inline-block;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+    min-width: 200px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Blue Button Style */
+.blue-btn {
+    background-color: var(--color-blue-light);
+    color: var(--color-white);
+    border: 2px solid var(--color-blue-dark);
+}
+
+.blue-btn:hover {
+    background-color: var(--color-blue-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Yellow Button Style */
+.yellow-btn {
+    background-color: var(--color-yellow);
+    color: var(--color-blue-dark); /* Dark text on yellow background */
+    border: 2px solid var(--color-blue-dark);
+}
+
+.yellow-btn:hover {
+    background-color: var(--color-yellow-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--color-blue-dark);
+    color: var(--color-white);
+    padding: 15px 0;
+    font-size: 0.9em;
+    margin-top: auto; /* Pushes footer to the bottom */
+}
